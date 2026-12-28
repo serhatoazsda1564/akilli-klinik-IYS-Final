@@ -1,0 +1,23 @@
+
+# Akıllı Klinik
+
+Akıllı Klinik, modern sağlık hizmetlerini tanıtmak amacıyla hazırlanmış örnek bir web projesidir.
+
+## Sayfalar
+
+- Ana Sayfa: /
+- Hakkımızda: /about
+- Doktorlarımız: /doctors
+- İletişim: /contact
+
+## Özellikler
+
+- Türkçe ve İngilizce dil desteği
+- Mobil uyumlu tasarım
+- Doktor tanıtım kartları
+- İletişim ve randevu talep formu
+- Özel 404 hata sayfası
+
+## Konum
+
+Antalya, Türkiye

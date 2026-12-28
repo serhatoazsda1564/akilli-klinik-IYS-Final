@@ -1,0 +1,5 @@
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://akilli-klinik.vercel.app/sitemap.xml
