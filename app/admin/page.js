@@ -13,6 +13,7 @@ export default function AdminPage() {
   const [email, setEmail] = useState("");
 
   const [counts, setCounts] = useState({
+    pages: 0,
     articles: 0,
     gallery: 0,
     messages: 0,
@@ -45,11 +46,16 @@ export default function AdminPage() {
       setEmail(user.email || "");
 
       const [
+        pagesResult,
         articlesResult,
         galleryResult,
         messagesResult,
         unreadResult,
       ] = await Promise.all([
+        supabase
+          .from("site_pages")
+          .select("id", { count: "exact", head: true }),
+
         supabase
           .from("articles")
           .select("id", { count: "exact", head: true }),
@@ -69,6 +75,7 @@ export default function AdminPage() {
       ]);
 
       setCounts({
+        pages: pagesResult.count || 0,
         articles: articlesResult.count || 0,
         gallery: galleryResult.count || 0,
         messages: messagesResult.count || 0,
@@ -102,6 +109,7 @@ export default function AdminPage() {
 
         <nav>
           <Link href="/admin">Genel Bakış</Link>
+          <Link href="/admin/pages">Sayfalar</Link>
           <Link href="/admin/articles">Makaleler</Link>
           <Link href="/admin/gallery">Galeri</Link>
           <Link href="/admin/messages">
@@ -133,6 +141,11 @@ export default function AdminPage() {
 
         <div className="admin-stat-grid">
           <div className="admin-stat-card">
+            <span>Toplam Sayfa</span>
+            <strong>{counts.pages}</strong>
+          </div>
+
+          <div className="admin-stat-card">
             <span>Toplam Makale</span>
             <strong>{counts.articles}</strong>
           </div>
@@ -155,12 +168,19 @@ export default function AdminPage() {
 
         <div className="admin-shortcuts">
           <h2>Hızlı İşlemler</h2>
+
+          <Link href="/admin/pages">
+            Sayfaları Yönet →
+          </Link>
+
           <Link href="/admin/articles">
             Makaleleri Yönet →
           </Link>
+
           <Link href="/admin/gallery">
             Galeriyi Yönet →
           </Link>
+
           <Link href="/admin/messages">
             Gelen Mesajları Görüntüle →
           </Link>

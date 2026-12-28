@@ -2382,4 +2382,394 @@ textarea {
 .articles-status {
   text-align: center;
   padding: 40px 20px;
+}/* =========================================
+   ADMIN PANELİ - DÜZENLİ İÇERİK EDİTÖRÜ
+========================================= */
+
+.admin-content-page {
+  max-width: 1250px;
+  padding: 40px;
+  background: #f4f7fa;
+}
+
+.admin-content-header {
+  padding: 25px 30px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #e6edf2;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(20, 60, 80, 0.04);
+}
+
+.admin-content-header h1 {
+  margin: 0 0 8px;
+  color: #173b50;
+  font-size: 27px;
+}
+
+.admin-content-header p {
+  margin: 0;
+  color: #71818c;
+  font-size: 14px;
+}
+
+.admin-content-header button {
+  padding: 12px 20px;
+  border-radius: 9px;
+  background: #176b87;
+  transition: 0.2s;
+}
+
+.admin-content-header button:hover {
+  background: #10546c;
+  transform: translateY(-2px);
+}
+
+.admin-editor-form,
+.admin-article-list {
+  padding: 32px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  border: 1px solid #e6edf2;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(20, 60, 80, 0.045);
+}
+
+.admin-editor-form h2,
+.admin-article-list h2 {
+  padding-bottom: 15px;
+  margin: 0 0 22px;
+  border-bottom: 1px solid #edf1f4;
+  color: #173b50;
+  font-size: 21px;
+}
+
+.admin-editor-form > label:not(.admin-publish-option) {
+  margin: 20px 0 8px;
+  color: #294653;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.admin-editor-form > input,
+.admin-editor-form > textarea {
+  display: block;
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dce5eb;
+  border-radius: 9px;
+  background: #fbfcfd;
+  color: #263d4b;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.admin-editor-form > input:focus,
+.admin-editor-form > textarea:focus {
+  outline: none;
+  border-color: #176b87;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.09);
+}
+
+.admin-editor-form > textarea {
+  min-height: 110px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.admin-editor-form input::placeholder,
+.admin-editor-form textarea::placeholder {
+  color: #a1adb5;
+}
+
+.admin-publish-option {
+  padding: 15px;
+  margin: 25px 0;
+  border: 1px solid #dcece9;
+  border-radius: 10px;
+  background: #f3faf8;
+  font-size: 14px;
+}
+
+.admin-form-actions {
+  padding-top: 20px;
+  margin-top: 20px;
+  border-top: 1px solid #edf1f4;
+}
+
+.admin-form-actions button {
+  min-width: 130px;
+  padding: 13px 22px;
+  border-radius: 9px;
+  background: #176b87;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.admin-form-actions button:hover {
+  background: #10546c;
+  transform: translateY(-2px);
+}
+
+.admin-form-actions button[type="button"] {
+  background: #788994;
+}
+
+.admin-form-message {
+  padding: 12px 15px;
+  border-radius: 9px;
+  background: #eaf7f2;
+  color: #16734e;
+  font-size: 14px;
+}
+
+.admin-article-item {
+  padding: 20px 0;
+}
+
+.admin-article-item strong {
+  font-size: 15px;
+}
+
+.admin-item-actions button {
+  min-width: 85px;
+  padding: 9px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .admin-content-page {
+    padding: 20px 14px;
+  }
+
+  .admin-content-header {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .admin-editor-form,
+  .admin-article-list {
+    padding: 20px;
+  }
+
+  .admin-editor-form h2,
+  .admin-article-list h2 {
+    font-size: 19px;
+  }
+
+  .admin-form-actions {
+    flex-direction: column;
+  }
+
+  .admin-form-actions button {
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+   AKILLI KLINIK - SAYFA YONETIMI FORMU
+========================================= */
+
+.admin-pages-form {
+  width: 100%;
+  max-width: 100%;
+  padding: 28px;
+  margin: 20px 0 30px;
+  background: #ffffff;
+  border: 1px solid #e5ebef;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(20, 60, 80, 0.04);
+  box-sizing: border-box;
+}
+
+.admin-pages-form .pages-form-section {
+  display: block;
+  width: 100%;
+  padding: 22px 0;
+  margin: 0;
+  border: 0;
+  border-bottom: 1px solid #edf1f4;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.admin-pages-form .pages-section-heading {
+  margin: 0 0 18px;
+}
+
+.admin-pages-form .pages-section-heading > span {
+  display: none;
+}
+
+.admin-pages-form .pages-section-heading h3 {
+  margin: 0 0 5px;
+  color: #183d50;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.admin-pages-form .pages-section-heading p {
+  margin: 0;
+  color: #82919b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.admin-pages-form .pages-form-section > label:not(.pages-publish-option) {
+  display: block;
+  width: 100%;
+  margin: 0 0 18px;
+  color: #344e5d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-pages-form .pages-form-section > label:not(.pages-publish-option) input,
+.admin-pages-form .pages-form-section > label:not(.pages-publish-option) textarea {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border: 1px solid #dce5eb;
+  border-radius: 8px;
+  background: #fbfcfd;
+  color: #263d4b;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.admin-pages-form .pages-form-section > label:not(.pages-publish-option) input {
+  height: 44px;
+}
+
+.admin-pages-form .pages-form-section > label:not(.pages-publish-option) textarea {
+  min-height: 125px;
+  line-height: 1.7;
+  resize: vertical;
+}
+
+.admin-pages-form input:focus,
+.admin-pages-form textarea:focus {
+  border-color: #176b87;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.08);
+}
+
+.admin-pages-form input::placeholder,
+.admin-pages-form textarea::placeholder {
+  color: #a1adb5;
+  font-size: 13px;
+}
+
+.admin-pages-form .pages-form-section label small {
+  display: block;
+  margin-top: 6px;
+  color: #8998a1;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.admin-pages-form .pages-publish-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  margin: 12px 0 0;
+  background: #f3f8fa;
+  border: 1px solid #e2ebef;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.admin-pages-form .pages-publish-option input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: #176b87;
+}
+
+.admin-pages-form .pages-publish-option span {
+  display: block;
+}
+
+.admin-pages-form .pages-publish-option strong {
+  display: block;
+  color: #344e5d;
+  font-size: 13px;
+}
+
+.admin-pages-form .pages-publish-option small {
+  display: block;
+  margin-top: 3px;
+  color: #82919b;
+  font-size: 12px;
+}
+
+.admin-pages-form .pages-form-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 22px;
+  margin: 0;
+  border: 0;
+}
+
+.admin-pages-form .pages-form-actions button {
+  min-width: 135px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #176b87;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-pages-form .pages-form-actions button[type="button"] {
+  background: #edf2f5;
+  color: #526571;
+}
+
+.admin-pages-form .pages-form-actions button:hover {
+  opacity: 0.9;
+}
+
+@media (min-width: 850px) {
+  .admin-pages-form .pages-form-section:nth-of-type(2),
+  .admin-pages-form .pages-form-section:nth-of-type(3) {
+    display: inline-block;
+    width: calc(50% - 10px);
+    vertical-align: top;
+  }
+
+  .admin-pages-form .pages-form-section:nth-of-type(2) {
+    margin-right: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .admin-pages-form {
+    padding: 16px;
+  }
+
+  .admin-pages-form .pages-form-section {
+    padding: 17px 0;
+  }
+
+  .admin-pages-form .pages-form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-pages-form .pages-form-actions button {
+    width: 100%;
+  }
 }

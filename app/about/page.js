@@ -1,12 +1,45 @@
 
 "use client";
 
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useLanguage } from "../components/LanguageProvider";
+import { supabase } from "../lib/supabase";
 
 export default function AboutPage() {
   const { language, setLanguage } = useLanguage();
   const en = language === "EN";
+
+  const [pageContent, setPageContent] = useState(null);
+
+  useEffect(() => {
+    async function loadPageContent() {
+      const { data, error } = await supabase
+        .from("site_pages")
+        .select("*")
+        .eq("slug", "about")
+        .eq("is_published", true)
+        .maybeSingle();
+
+      if (!error && data) {
+        setPageContent(data);
+      }
+    }
+
+    loadPageContent();
+  }, []);
+
+  const dynamicTitle = en
+    ? pageContent?.title_en
+    : pageContent?.title_tr;
+
+  const dynamicContent = en
+    ? pageContent?.content_en
+    : pageContent?.content_tr;
+
+  const paragraphs = dynamicContent
+    ? dynamicContent.split(/\n\s*\n/).filter(Boolean)
+    : [];
 
   const values = [
     {
@@ -99,9 +132,13 @@ export default function AboutPage() {
         <div className="container about-intro-grid">
           <div className="about-intro-image">
             <img
-              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200"
+              src={
+                pageContent?.image_url ||
+                "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200"
+              }
               alt={en ? "Healthcare professionals" : "Sağlık ve bakım hizmetleri"}
             />
+
             <div className="about-image-label">
               <span>✚</span>
               <div>
@@ -119,22 +156,31 @@ export default function AboutPage() {
             </span>
 
             <h2>
-              {en
-                ? "Care That Makes Life Easier"
-                : "Hayatı Kolaylaştıran Bakım Anlayışı"}
+              {dynamicTitle ||
+                (en
+                  ? "Care That Makes Life Easier"
+                  : "Hayatı Kolaylaştıran Bakım Anlayışı")}
             </h2>
 
-            <p>
-              {en
-                ? "Akıllı Klinik is a technology-focused care concept designed to support older adults and individuals with disabilities in their daily lives."
-                : "Akıllı Klinik, yaşlı ve engelli bireylerin günlük yaşamlarını desteklemek amacıyla tasarlanmış teknoloji odaklı bir bakım projesidir."}
-            </p>
+            {paragraphs.length > 0 ? (
+              paragraphs.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))
+            ) : (
+              <>
+                <p>
+                  {en
+                    ? "Akıllı Klinik is a technology-focused care concept designed to support older adults and individuals with disabilities in their daily lives."
+                    : "Akıllı Klinik, yaşlı ve engelli bireylerin günlük yaşamlarını desteklemek amacıyla tasarlanmış teknoloji odaklı bir bakım projesidir."}
+                </p>
 
-            <p>
-              {en
-                ? "Our approach focuses on making care processes easier to follow through smart solutions, accessible information and a human-centered perspective."
-                : "Yaklaşımımız; akıllı çözümler, erişilebilir bilgilendirme ve insan odaklı bir bakış açısıyla bakım süreçlerini daha kolay takip edilebilir hale getirmeye odaklanır."}
-            </p>
+                <p>
+                  {en
+                    ? "Our approach focuses on making care processes easier to follow through smart solutions, accessible information and a human-centered perspective."
+                    : "Yaklaşımımız; akıllı çözümler, erişilebilir bilgilendirme ve insan odaklı bir bakış açısıyla bakım süreçlerini daha kolay takip edilebilir hale getirmeye odaklanır."}
+                </p>
+              </>
+            )}
 
             <ul className="about-feature-list">
               <li>

@@ -19,6 +19,12 @@ export const metadata = {
   ],
   authors: [{ name: "Akıllı Klinik" }],
   creator: "Akıllı Klinik",
+
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+  },
+
   openGraph: {
     title: "Akıllı Klinik | Sağlıklı Yaşam, Güvenli Gelecek",
     description:

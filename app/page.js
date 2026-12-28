@@ -93,7 +93,13 @@ export default function HomePage() {
       <header className="header">
         <div className="container nav-container">
           <Link href="/" className="logo">
-            <span className="logo-icon">✚</span>
+            <img
+              src="/logo.png"
+              alt="Akıllı Klinik Logo"
+              width="180"
+              height="100"
+              style={{ objectFit: "contain" }}
+            />
             <span>Akıllı Klinik</span>
           </Link>
 
@@ -213,7 +219,13 @@ export default function HomePage() {
         <div className="container footer-content">
           <div>
             <Link href="/" className="logo footer-logo">
-              <span className="logo-icon">✚</span>
+              <img
+                src="/logo.png"
+                alt="Akıllı Klinik Logo"
+                width="46"
+                height="46"
+                style={{ objectFit: "contain" }}
+              />
               <span>Akıllı Klinik</span>
             </Link>
             <p>{t.footer}</p>
