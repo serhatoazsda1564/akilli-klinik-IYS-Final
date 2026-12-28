@@ -2773,3 +2773,58 @@ textarea {
     width: 100%;
   }
 }
+
+/* =========================================
+   MOBİL METİN TAŞMASI DÜZELTMESİ
+========================================= */
+
+@media (max-width: 768px) {
+  html,
+  body {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  main,
+  section,
+  article,
+  div,
+  header,
+  footer,
+  nav {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  span,
+  a,
+  li,
+  label,
+  small,
+  strong,
+  td,
+  th {
+    white-space: normal !important;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    max-width: 100%;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  input,
+  textarea,
+  select {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
