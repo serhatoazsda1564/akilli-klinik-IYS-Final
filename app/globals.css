@@ -515,6 +515,40 @@ textarea {
   font-size: 28px;
 }
 
+/* ANA SAYFA ÜST LOGOSU */
+.header .home-brand {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex: 0 0 auto;
+  width: 220px;
+  max-width: 220px;
+  min-width: 0;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.header .home-brand img {
+  display: block;
+  width: 220px;
+  height: 75px;
+  max-width: 100%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .header .home-brand {
+    width: 190px;
+    max-width: 190px;
+  }
+
+  .header .home-brand img {
+    width: 190px;
+    height: 65px;
+  }
+}
+
 .nav-menu {
   display: flex;
   align-items: center;
@@ -2826,5 +2860,298 @@ textarea {
   select {
     max-width: 100%;
     box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   TABLET VE TELEFON GENEL UYUMLULUK
+========================================= */
+
+@media (max-width: 1024px) {
+  .container {
+    width: calc(100% - 36px);
+    max-width: 100%;
+  }
+
+  .about-intro-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .services-page .services-grid,
+  .team-grid,
+  .gallery-page .gallery-grid,
+  .articles-page .articles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* FLEX VE GRID ALANLARINDA TAŞMAYI ÖNLE */
+.container,
+.nav-container,
+.contact-grid,
+.about-intro-grid,
+.services-grid,
+.team-grid,
+.gallery-grid,
+.articles-grid,
+.admin-main {
+  min-width: 0;
+}
+
+.contact-info,
+.contact-form-wrapper,
+.service-card,
+.team-card,
+.gallery-card,
+.article-card,
+.about-intro-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+li,
+td,
+th {
+  overflow-wrap: break-word;
+}
+
+/* TELEFON */
+@media (max-width: 700px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .about-intro-grid,
+  .about-mission-grid,
+  .about-values-grid,
+  .services-page .services-grid,
+  .team-grid,
+  .gallery-page .gallery-grid,
+  .articles-page .articles-grid,
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-intro-content,
+  .contact-info,
+  .contact-form-wrapper,
+  .service-card,
+  .team-card,
+  .gallery-card,
+  .article-card {
+    width: 100%;
+  }
+
+  .about-hero h1,
+  .services-hero h1,
+  .team-hero h1,
+  .gallery-hero h1,
+  .articles-hero h1 {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .section-padding {
+    padding: 45px 0;
+  }
+
+  .footer-content {
+    flex-wrap: wrap;
+  }
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+}
+
+/* ÇOK DAR TELEFONLAR */
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .contact-info,
+  .contact-form-wrapper,
+  .admin-editor-form,
+  .admin-article-list {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
+
+/* =========================================
+   TABLET VE TELEFON GENEL UYUMLULUK
+========================================= */
+
+@media (max-width: 1024px) {
+  .container {
+    width: calc(100% - 36px);
+    max-width: 100%;
+  }
+
+  .about-intro-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .services-page .services-grid,
+  .team-grid,
+  .gallery-page .gallery-grid,
+  .articles-page .articles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* FLEX VE GRID ALANLARINDA TAŞMAYI ÖNLE */
+.container,
+.nav-container,
+.contact-grid,
+.about-intro-grid,
+.services-grid,
+.team-grid,
+.gallery-grid,
+.articles-grid,
+.admin-main {
+  min-width: 0;
+}
+
+.contact-info,
+.contact-form-wrapper,
+.service-card,
+.team-card,
+.gallery-card,
+.article-card,
+.about-intro-content {
+  min-width: 0;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+li,
+td,
+th {
+  overflow-wrap: break-word;
+}
+
+/* TELEFON */
+@media (max-width: 700px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+
+  .about-intro-grid,
+  .about-mission-grid,
+  .about-values-grid,
+  .services-page .services-grid,
+  .team-grid,
+  .gallery-page .gallery-grid,
+  .articles-page .articles-grid,
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-intro-content,
+  .contact-info,
+  .contact-form-wrapper,
+  .service-card,
+  .team-card,
+  .gallery-card,
+  .article-card {
+    width: 100%;
+  }
+
+  .about-hero h1,
+  .services-hero h1,
+  .team-hero h1,
+  .gallery-hero h1,
+  .articles-hero h1 {
+    font-size: clamp(28px, 8vw, 38px);
+  }
+
+  .section-padding {
+    padding: 45px 0;
+  }
+
+  .footer-content {
+    flex-wrap: wrap;
+  }
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+}
+
+/* ÇOK DAR TELEFONLAR */
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .contact-info,
+  .contact-form-wrapper,
+  .admin-editor-form,
+  .admin-article-list {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
+/* MOBİL ANA SAYFA LOGO DÜZELTMESİ */
+@media (max-width: 700px) {
+  .header .nav-container {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  .header .home-brand {
+    display: flex !important;
+    flex: 0 0 190px !important;
+    width: 190px !important;
+    min-width: 190px !important;
+    max-width: 190px !important;
+    overflow: visible !important;
+  }
+
+  .header .home-brand img {
+    display: block !important;
+    width: 190px !important;
+    min-width: 190px !important;
+    height: 65px !important;
+    max-width: none !important;
+    flex-shrink: 0 !important;
+    object-fit: contain !important;
   }
 }

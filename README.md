@@ -1,61 +1,51 @@
-# 🏥 Akıllı Klinik
+# Akıllı Klinik – Yaşlı ve Engelli Bakımı
 
-**Modern, kullanıcı dostu ve mobil uyumlu sağlık hizmetleri web sitesi.**
+Akıllı Klinik, yaşlı ve engelli bireylerin yaşam kalitesini artırmayı hedefleyen teknoloji destekli bakım çözümlerini tanıtan, Türkçe ve İngilizce dil desteğine sahip bir web projesidir.
 
-Akıllı Klinik, kullanıcıların klinik hizmetlerini inceleyebileceği, doktorları tanıyabileceği ve randevu talebi oluşturabileceği örnek bir sağlık web projesidir.
+## Canlı Web Sitesi
 
-## 🌐 Proje Özellikleri
+https://akilli-klinik.vercel.app/
+
+## Proje Özellikleri
 
 - Türkçe ve İngilizce dil desteği
-- Responsive tasarım (Mobil, tablet ve masaüstü)
+- Mobil, tablet ve masaüstü uyumlu tasarım
 - Ana sayfa
-- Hakkımızda sayfası
-- Doktorlarımız sayfası
-- İletişim ve randevu formu
-- Form doğrulama
-- Özel 404 hata sayfası
-- SEO ve yapılandırılmış veri desteği
-- Sitemap, robots.txt ve llms.txt
-- Mobil hamburger menü
-- Lighthouse performans optimizasyonu
+- Hakkımızda
+- Hizmetler
+- Ekibimiz
+- Galeri
+- Makaleler
+- İletişim
+- Yönetici giriş sistemi
+- İçerik yönetim paneli
+- Makale ve galeri içeriklerini yönetme
+- Supabase veritabanı entegrasyonu
+- Vercel üzerinden canlı yayın
 
-## 🛠️ Kullanılan Teknolojiler
+## Kullanılan Teknolojiler
 
 - Next.js
 - React
 - JavaScript
 - CSS
+- Supabase
 - Git ve GitHub
 - Vercel
 
-## 📁 Sayfalar
-
-| Sayfa | Adres |
-|---|---|
-| Ana Sayfa | `/` |
-| Hakkımızda | `/about` |
-| Doktorlarımız | `/doctors` |
-| İletişim | `/contact` |
-
-## 💻 Yerel Ortamda Çalıştırma
+## Yerel Ortamda Çalıştırma
 
 Projeyi bilgisayarınıza indirdikten sonra terminalde:
 
-```bash
-npm install
-npm run dev
-```
+    npm install
+    npm run dev
 
-Ardından tarayıcıdan `http://localhost:3000` adresini açabilirsiniz.
+Ardından tarayıcıdan http://localhost:3000 adresini açabilirsiniz.
 
-## 📱 Responsive Tasarım
+## Proje Amacı
 
-Proje 390px mobil, 768px tablet ve 1440px masaüstü ekran boyutlarında test edilmiştir.
+Bu proje, İçerik Yönetim Sistemleri dersi final çalışması kapsamında hazırlanmıştır. Amaç, yaşlı ve engelli bireylere yönelik bakım teknolojilerini tanıtan, iki dilde yayın yapabilen ve yönetici paneli üzerinden içerikleri yönetilebilen bir web sitesi geliştirmektir.
 
-## 🚀 Yayın
+## Geliştirici
 
-Canlı proje bağlantısı: Yayınlandıktan sonra eklenecek.
-
-## 📌 Not
-
-Bu proje eğitim ve dönem sonu final projesi kapsamında hazırlanmıştır. İletişim ve randevu formları demo amaçlıdır; gerçek bir sağlık kuruluşuna bağlı değildir.
+Akıllı Klinik – İçerik Yönetim Sistemleri Final Projesi

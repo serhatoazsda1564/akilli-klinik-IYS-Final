@@ -92,17 +92,12 @@ export default function HomePage() {
     <main>
       <header className="header">
         <div className="container nav-container">
-          <Link href="/" className="logo">
-            <img
-              src="/logo.png"
-              alt="Akıllı Klinik Logo"
-              width="180"
-              height="100"
-              style={{ objectFit: "contain" }}
-            />
-            <span>Akıllı Klinik</span>
-          </Link>
-
+         <Link href="/" className="logo home-brand">
+  <img
+    src="/logo.png"
+    alt="Akıllı Klinik"
+  />
+</Link>
           <button className="mobile-menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
             ☰
           </button>
